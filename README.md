@@ -2,7 +2,7 @@
 
 Compare AI API trials, developer credits and hosted compute. Some offers require student status, event participation or identity checks. **Open** reflects recorded dates. Confirm eligibility and renewal costs with the provider before signing up.
 
-**53 listings** · [Search & filter](https://rhinoloot.pages.dev/browse?kind=api&lang=en&utm_source=github&utm_campaign=awesome) · [中文目录](https://rhinoloot.pages.dev/browse?kind=api&utm_source=github&utm_campaign=awesome) · [RSS](https://rhinoloot.pages.dev/feed.xml?kind=api)
+**54 listings** · [Search & filter](https://rhinoloot.pages.dev/browse?kind=api&lang=en&utm_source=github&utm_campaign=awesome) · [中文目录](https://rhinoloot.pages.dev/browse?kind=api&utm_source=github&utm_campaign=awesome) · [RSS](https://rhinoloot.pages.dev/feed.xml?kind=api)
 
 Checked daily against [Rhinoloot](https://rhinoloot.pages.dev/?utm_source=github&utm_campaign=awesome). Only open, unsponsored API-category listings with a source link are included. Offer amounts retain their original wording. A dash means no recorded date.
 
@@ -40,11 +40,10 @@ Checked daily against [Rhinoloot](https://rhinoloot.pages.dev/?utm_source=github
 | --- | --- | --- | --- | --- |
 | [AxForge](https://rhinoloot.pages.dev/content/57?lang=en&utm_source=github&utm_medium=referral&utm_campaign=awesome) | 300 万 Tokens / 30 天 | — | 2026-12-12 | [Source](https://axforge.ai/pricing/) |
 
-## Card policy unknown (29)
+## Card policy unknown (30)
 
 | Provider & terms | Credits or allowance | Deadline (UTC) | Last checked | Source |
 | --- | --- | --- | --- | --- |
-| [3SVK / Adaption Labs / Unstop](https://rhinoloot.pages.dev/content/195?lang=en&utm_source=github&utm_medium=referral&utm_campaign=awesome) | 符合资格的参赛者 US$500 平台额度 | 2026-12-20 | 2026-12-12 | [Source](https://unstop.com/hackathons/cloud-innovation-challenge-jawaharlal-nehru-technological-university-jntuh-hyderabad-1652247) |
 | [BuildX / Unstop](https://rhinoloot.pages.dev/content/162?lang=en&utm_source=github&utm_medium=referral&utm_campaign=awesome) | $500/人 Adaption + $100 Inkloom | 2027-01-07 | — | [Source](https://unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178) |
 | [BuildX / Unstop](https://rhinoloot.pages.dev/content/194?lang=en&utm_source=github&utm_medium=referral&utm_campaign=awesome) | $700 AI credits/人（$100 Inkloom + $500 Adaption + $100 ASI） | 2027-01-04 | — | [Source](https://unstop.com/hackathons/hackthefuture-hackathon-buildx-1839918) |
 | [cite &amp; slayy / Devpost](https://rhinoloot.pages.dev/content/164?lang=en&utm_source=github&utm_medium=referral&utm_campaign=awesome) | $500/人 Adaption credits | 2026-12-25 | — | [Source](https://slayy-hacks.devpost.com/) |
@@ -62,10 +61,12 @@ Checked daily against [Rhinoloot](https://rhinoloot.pages.dev/?utm_source=github
 | [Twilio](https://rhinoloot.pages.dev/content/243?lang=en&utm_source=github&utm_medium=referral&utm_campaign=awesome) | US$25 Twilio 使用额度 | 2027-01-22 | 2026-12-12 | [Source](https://twilio.devpost.com/rules) |
 | [XR Bootcamp / Devpost](https://rhinoloot.pages.dev/content/167?lang=en&utm_source=github&utm_medium=referral&utm_campaign=awesome) | 开发福利按任务解锁，非报名即领 | 2027-02-01 | 2026-12-12 | [Source](https://pico-space-program.devpost.com/) |
 | [七牛云](https://rhinoloot.pages.dev/content/259?lang=en&utm_source=github&utm_medium=referral&utm_campaign=awesome) | 每日 1 亿 Token | 2026-12-31 | — | [Source](https://www.aiyangmao.xyz/activities/qiniu-conatus-daily-1e-tokens) |
+| [上海人工智能实验室 × 沐曦股份](https://rhinoloot.pages.dev/content/305?lang=en&utm_source=github&utm_medium=referral&utm_campaign=awesome) | 重点课题最高 100 亿 Token + GPU 卡时 | — | 2026-12-20 | [Source](https://mp.weixin.qq.com/s/-IhQBOPJsVSUv0f0OSxEJg) |
 | [云知声 Token Hub](https://rhinoloot.pages.dev/content/219?lang=en&utm_source=github&utm_medium=referral&utm_campaign=awesome) | 2,500 credits/周 | — | — | [Source](https://maas.unisound.com/token-plan) |
 | [微信云开发](https://rhinoloot.pages.dev/content/261?lang=en&utm_source=github&utm_medium=referral&utm_campaign=awesome) | 10 亿 Token + 10 万张生图 | 2026-12-31 | — | [Source](https://www.aiyangmao.xyz/activities/cloudbase-ai-pack-1b-token) |
 | [智谱 GLM-5](https://rhinoloot.pages.dev/content/276?lang=en&utm_source=github&utm_medium=referral&utm_campaign=awesome) | 多通道免费额度 | — | — | [Source](https://www.aiyangmao.xyz/activities/unorouter-glm5-free-models) |
 | [月之暗面 Kimi](https://rhinoloot.pages.dev/content/257?lang=en&utm_source=github&utm_medium=referral&utm_campaign=awesome) | 15 元代金券 | — | — | [Source](https://platform.moonshot.cn/) |
+| [月之暗面 Kimi](https://rhinoloot.pages.dev/content/306?lang=en&utm_source=github&utm_medium=referral&utm_campaign=awesome) | 最高 ¥150,000 API 额度（约 70 亿 tokens） | — | 2026-12-20 | [Source](https://www.kimi.com/news/kimi-for-science-program) |
 | [硅基流动 SiliconFlow](https://rhinoloot.pages.dev/content/223?lang=en&utm_source=github&utm_medium=referral&utm_campaign=awesome) | 部分模型当前 ¥0 | — | 2026-12-12 | [Source](https://www.siliconflow.cn/pricing) |
 | [美团 LongCat](https://rhinoloot.pages.dev/content/222?lang=en&utm_source=github&utm_medium=referral&utm_campaign=awesome) | 5,000 万 tokens/天 | — | — | [Source](https://longcat.chat/) |
 | [腾讯云 Cloud Studio](https://rhinoloot.pages.dev/content/274?lang=en&utm_source=github&utm_medium=referral&utm_campaign=awesome) | 2 机时/天 | — | — | [Source](https://yangmao.psycioxyxs.my/deals/cloud-studio-0c03) |
