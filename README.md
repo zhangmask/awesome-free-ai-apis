@@ -2,7 +2,7 @@
 
 Compare AI API trials, developer credits and hosted compute. Some offers require student status, event participation or identity checks. **Open** reflects recorded dates. Confirm eligibility and renewal costs with the provider before signing up.
 
-**53 listings** · [Search & filter](https://rhinoloot.pages.dev/browse?kind=api&lang=en&utm_source=github&utm_campaign=awesome) · [中文目录](https://rhinoloot.pages.dev/browse?kind=api&utm_source=github&utm_campaign=awesome) · [RSS](https://rhinoloot.pages.dev/feed.xml?kind=api)
+**52 listings** · [Search & filter](https://rhinoloot.pages.dev/browse?kind=api&lang=en&utm_source=github&utm_campaign=awesome) · [中文目录](https://rhinoloot.pages.dev/browse?kind=api&utm_source=github&utm_campaign=awesome) · [RSS](https://rhinoloot.pages.dev/feed.xml?kind=api)
 
 Checked daily against [Rhinoloot](https://rhinoloot.pages.dev/?utm_source=github&utm_campaign=awesome). Only open, unsponsored API-category listings with a source link are included. Offer amounts retain their original wording. A dash means no recorded date.
 
@@ -40,13 +40,12 @@ Checked daily against [Rhinoloot](https://rhinoloot.pages.dev/?utm_source=github
 | --- | --- | --- | --- | --- |
 | [AxForge](https://rhinoloot.pages.dev/content/57?lang=en&utm_source=github&utm_medium=referral&utm_campaign=awesome) | 300 万 Tokens / 30 天 | — | 2026-12-12 | [Source](https://axforge.ai/pricing/) |
 
-## Card policy unknown (29)
+## Card policy unknown (28)
 
 | Provider & terms | Credits or allowance | Deadline (UTC) | Last checked | Source |
 | --- | --- | --- | --- | --- |
 | [BuildX / Unstop](https://rhinoloot.pages.dev/content/162?lang=en&utm_source=github&utm_medium=referral&utm_campaign=awesome) | $500/人 Adaption + $100 Inkloom | 2027-01-07 | — | [Source](https://unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178) |
 | [BuildX / Unstop](https://rhinoloot.pages.dev/content/194?lang=en&utm_source=github&utm_medium=referral&utm_campaign=awesome) | $700 AI credits/人（$100 Inkloom + $500 Adaption + $100 ASI） | 2027-01-04 | — | [Source](https://unstop.com/hackathons/hackthefuture-hackathon-buildx-1839918) |
-| [cite &amp; slayy / Devpost](https://rhinoloot.pages.dev/content/164?lang=en&utm_source=github&utm_medium=referral&utm_campaign=awesome) | $500/人 Adaption credits | 2026-12-25 | — | [Source](https://slayy-hacks.devpost.com/) |
 | [ElevenLabs](https://rhinoloot.pages.dev/content/268?lang=en&utm_source=github&utm_medium=referral&utm_campaign=awesome) | 1 万字符/月 | — | — | [Source](https://elevenlabs.io/pricing) |
 | [JetBrains · Cloud9](https://rhinoloot.pages.dev/content/242?lang=en&utm_source=github&utm_medium=referral&utm_campaign=awesome) | 两个月 AI Ultimate，另有 IDE 工具码 | 2027-01-12 | 2026-12-12 | [Source](https://cloud9.devpost.com/rules) |
 | [Kaggle](https://rhinoloot.pages.dev/content/265?lang=en&utm_source=github&utm_medium=referral&utm_campaign=awesome) | 30 小时 GPU + 20 小时 TPU/周 | — | — | [Source](https://www.kaggle.com/docs/notebooks) |
